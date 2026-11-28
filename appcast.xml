@@ -3,6 +3,15 @@
     <channel>
         <title>Annotake</title>
         <item>
+            <title>Annotake 0.4.0 (259)</title>
+            <pubDate>Sat, 28 Nov 2026 22:56:15 +0000</pubDate>
+            <sparkle:version>259</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Two new things. While recording, Right ⌘ + Space saves the frame on screen, so a tooltip or any small moment Annotake wouldn't keep by itself reaches the card. And in the filmstrip's full screen, drag across a frame to crop it: A gives every frame the same crop, and R resets one.</p>]]></description>
+            <enclosure url="https://github.com/fayzan123/annotake-releases/releases/download/v0.4.0-259/Annotake.zip" length="3552147" type="application/octet-stream" sparkle:edSignature="Sn7nxgyaJYJxc7DatE0Q1c4pAtC5zBc+Sqbok+TyafPOnupLBfBfNW+7oi23B6GEi3buN5dN2nFA5H+F/U3jBw=="></enclosure>
+        </item>
+        <item>
             <title>Annotake 0.3.1 (249)</title>
             <pubDate>Fri, 30 Oct 2026 04:27:31 +0000</pubDate>
             <sparkle:version>249</sparkle:version>
