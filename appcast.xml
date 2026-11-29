@@ -3,6 +3,15 @@
     <channel>
         <title>Annotake</title>
         <item>
+            <title>Annotake 0.5.0 (269)</title>
+            <pubDate>Sun, 29 Nov 2026 00:21:09 +0000</pubDate>
+            <sparkle:version>269</sparkle:version>
+            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Record just an area of the screen: choose Area in Settings → Record, double-tap, and drag the part that matters.</p>]]></description>
+            <enclosure url="https://github.com/fayzan123/annotake-releases/releases/download/v0.5.0-269/Annotake.zip" length="3625183" type="application/octet-stream" sparkle:edSignature="yJr4a5XQhU4hOaym4QXCzo+NSKZSk1G4TsWT2XmpKOmxszIgAvoP8D6qQPYPK6NS42U3ajAA2mkuMBA/iKWoDA=="></enclosure>
+        </item>
+        <item>
             <title>Annotake 0.4.0 (259)</title>
             <pubDate>Sat, 28 Nov 2026 22:56:15 +0000</pubDate>
             <sparkle:version>259</sparkle:version>
